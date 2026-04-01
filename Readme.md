@@ -4,7 +4,8 @@
 
 ### List of projects:
 1. **Fizz Buzz**
-    - In progress.
+    - *In progress (01/04/2026)*
+    - *Submitted for review (01/04/2026)*
 2. **Horoscope**
 3. **Leap Year Checker**
 
