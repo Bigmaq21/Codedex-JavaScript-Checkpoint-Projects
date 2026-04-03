@@ -6,8 +6,13 @@
 1. **Fizz Buzz**
     - *In progress (01/04/2026)*
     - *Submitted for review (01/04/2026)*
+    - Completed and accepted (03/04/2026)
 2. **Horoscope**
+    - *In progress (03/04/2026)*
+    - *Submitted for review (03/04/2026)*
 3. **Leap Year Checker**
+    - *In progress (03/04/2023)*
+    - *Submitted for review (03/04/2026)*
 
 ---
 > *folder created on 01/04/2026 by Aqeel Dilhan*
